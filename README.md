@@ -6,7 +6,7 @@ W paczce znajduje się **6 gotowych stron HTML**: strona główna i 5 podstron (
 
 > Wizualizacja koncepcyjna. Logo nie było jeszcze dostępne — w jego miejscu stoi neutralny znacznik **LOGO** (nagłówek i stopka). Fakty pochodzą z „Portfolio Studenckiego Koła Naukowego Informatyków w latach 2024/2025 – 2025/2026”; miejsca bez źródła wypełnia **Lorem Ipsum**.
 
-> **Dostępne są dwie wizualizacje:** „Kampus” (ten katalog główny) oraz nowsza, techniczna **„Core”** w folderze [`core/`](core/index.html) — 3 strony, motyw „developer platform”. Opis i inspiracje: [`core/README.md`](core/README.md).
+> **Dostępne są dwie wizualizacje:** „Kampus” (ten katalog główny) oraz nowsza, techniczna **„Core”** w folderze [`core/`](core/index.html) — 3 strony, granatowy motyw IT ze zdjęciami robotyki, e-sportu, kodu i retro gier. Opis i inspiracje: [`core/README.md`](core/README.md).
 
 ## Jak otworzyć
 
